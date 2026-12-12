@@ -37,7 +37,7 @@
   <div class="wrap project-head">
     <a class="backlink" href="../#projects">&larr; All projects</a>
     <p class="tag tag-solo">Solo project</p>
-    <p class="eyebrow">Designed, built, and programmed alone · Aug 2026 – present</p>
+    <p class="eyebrow">Designed, built, and programmed alone · Jul – Sep 2026</p>
     <h1>Smart Nightstand Hub</h1>
     <p class="lede">
       A bedside display for weather, calendar events, live bus times, and an alarm, with no apps
@@ -47,7 +47,7 @@
 
     <dl class="meta">
       <div><dt>My role</dt><dd>Everything — solo build</dd></div>
-      <div><dt>Timeline</dt><dd>Aug 2026 – Sep 2026</dd></div>
+      <div><dt>Timeline</dt><dd>Jul 2026 – Sep 2026</dd></div>
       <div><dt>Enclosure</dt><dd>11 × 8 × 16 cm, three parts</dd></div>
       <div><dt>Parts cost</dt><dd>$31.72</dd></div>
       <div><dt>Tools</dt><dd>SolidWorks · GD&amp;T · FDM 3D printing · ESP32 · C++</dd></div>
@@ -93,14 +93,14 @@
           locating pegs. A snug-fitting roof locks a sliding back panel in place, so the whole thing
           comes apart for service without cutting glue.</li>
         <li><strong>Reached a working fit in two print iterations</strong> by applying design for
-          manufacturability and tolerancing, widening openings where tree supports couldn't be removed safely, reorienting parts so they needed less support in the first place and rearranging the design for 3D printing to use fewer tree supports, and accounting for the ±0.15 mm my printer actually holds, measured on the printed parts with calipers.</li>
+          manufacturability and tolerancing, widening openings where tree supports couldn't be removed safely, reorienting parts so they needed less support in the first place, and accounting for the ±0.15 mm my printer actually holds, measured on the printed parts with calipers.</li>
       </ul>
 
       <h3>Thermal &amp; packaging decisions</h3>
       <ul>
         <li><strong>Thermally isolated the temperature sensor</strong> from the heat-generating
           electronics using a tapered top and a rear-panel airflow path. A sensor sitting next to a
-          warm regulator reports the regulator's temperature, not the room's, this was the
+          warm regulator reports the regulator's temperature, not the room's. That was the
           difference between a reading that means something and a reading that doesn't.</li>
         <li>Added ventilation, a USB-C port opening, and cutouts for both screens and the speaker,
           positioned so the wiring inside could actually reach them.</li>
@@ -121,8 +121,8 @@
         <li>Developed the <strong>C++ firmware</strong> with AI-assisted tools (Claude Code),
           integrating weather, calendar (iCal), and transit APIs into a two-screen interface with
           an alarm.</li>
-        <li><strong>Validated each subsystem on the hardware</strong>, displays, sensor, audio,
-          network, alarm, and debugged the wiring faults that testing exposed. It's been running as
+        <li><strong>Validated each subsystem on the hardware</strong> (displays, sensor, audio,
+          network and alarm) and debugged the wiring faults that testing exposed. It's been running as
           my daily alarm since.</li>
       </ul>
 
